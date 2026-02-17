@@ -6,3 +6,5 @@ This repository contains:
 - Documentation templates
 
 Created by: Hiba Ali
+## Updates
+This is my third commit for Lab Task 1.
